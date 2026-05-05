@@ -1,0 +1,10 @@
+These sources assume the main E-commerce app already provides:
+- com.ecommerce.entity.User, com.ecommerce.repository.UserRepository
+- com.ecommerce.security.JwtTokenProvider
+- org.springframework.security.core.userdetails.UserDetailsService
+- Spring Security permitting WebSocket handshake: .requestMatchers("/chat/**").permitAll()
+- Maven dependency: spring-boot-starter-websocket
+- Frontend: npm packages @stomp/stompjs and sockjs-client; Vite proxy /chat -> backend with ws:true
+- Frontend: import Chat in App.jsx, add /chat route and nav link (see main repo)
+
+This folder is a copy of the realtime chat module for reference or manual merge.
